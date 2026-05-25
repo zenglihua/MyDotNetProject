@@ -1,0 +1,240 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Application\\IndustrialDataProcessor.Application.csproj": {}
+  },
+  "projects": {
+    "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Application\\IndustrialDataProcessor.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Application\\IndustrialDataProcessor.Application.csproj",
+        "projectName": "IndustrialDataProcessor.Application",
+        "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Application\\IndustrialDataProcessor.Application.csproj",
+        "packagesPath": "C:\\Users\\KD\\.nuget\\packages\\",
+        "outputPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\VS2026\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\KD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\IndustrialDataProcessor.Contracts.csproj": {
+                "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\IndustrialDataProcessor.Contracts.csproj"
+              },
+              "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj": {
+                "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[14.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.Memory": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\IndustrialDataProcessor.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\IndustrialDataProcessor.Contracts.csproj",
+        "projectName": "IndustrialDataProcessor.Contracts",
+        "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\IndustrialDataProcessor.Contracts.csproj",
+        "packagesPath": "C:\\Users\\KD\\.nuget\\packages\\",
+        "outputPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\VS2026\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\KD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj": {
+                "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj",
+        "projectName": "IndustrialDataProcessor.Domain",
+        "projectPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\IndustrialDataProcessor.Domain.csproj",
+        "packagesPath": "C:\\Users\\KD\\.nuget\\packages\\",
+        "outputPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "D:\\VS2026\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\KD\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

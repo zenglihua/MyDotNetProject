@@ -1,0 +1,61 @@
+[2026-04-09 08:27:37.163 INF] [IndustrialDataProcessor.Infrastructure.BackgroundServices.OpcUaHostingService] [OPC UA] 开始启动/重启服务器...
+[2026-04-09 08:27:37.183 INF] [IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigCache] 缓存未命中，从数据库加载配置...
+[2026-04-09 08:27:41.767 FTL] [IndustrialDataProcessor.Infrastructure.BackgroundServices.OpcUaHostingService] [OPC UA] 服务器运行过程中发生致命错误，服务将停止
+SqlSugar.SqlSugarException: 中文提示 :  连接数据库过程中发生错误，检查服务器是否正常连接字符串是否正确，错误信息：Exception while connectingDbType="PostgreSQL";ConfigId="".
+English Message : Connection open error . Exception while connectingDbType="PostgreSQL";ConfigId="" 
+   at SqlSugar.Check.Exception(Boolean isException, String message, String[] args)
+   at SqlSugar.AdoProvider.CheckConnection()
+   at SqlSugar.PostgreSQLProvider.GetCommand(String sql, SugarParameter[] parameters)
+   at SqlSugar.AdoProvider.GetDataReaderAsync(String sql, SugarParameter[] parameters)
+   at SqlSugar.QueryableProvider`1.GetDataAsync[TResult](KeyValuePair`2 sqlObj)
+   at SqlSugar.QueryableProvider`1._ToListAsync[TResult]()
+   at SqlSugar.QueryableProvider`1.FirstAsync()
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigPersistenceRepository.GetLatestAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigPersistenceRepository.cs:line 40
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigRepository.GetLatestParsedConfigAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigRepository.cs:line 21
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigCache.GetOrLoadAsync(IWorkstationConfigRepository repository, CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigCache.cs:line 88
+   at IndustrialDataProcessor.Infrastructure.BackgroundServices.OpcUaHostingService.RunServerLoopAsync(CancellationToken loopToken) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\BackgroundServices\OpcUaHostingService.cs:line 119
+[2026-04-09 08:27:41.768 INF] [IndustrialDataProcessor.Infrastructure.BackgroundServices.OpcUaHostingService] [OPC UA] 服务器重启任务已在后台下发完毕
+[2026-04-09 08:27:41.782 INF] [IndustrialDataProcessor.Infrastructure.BackgroundServices.HeartbeatReporterHostingService] [心跳上报] 服务启动，上报端点: http://10.9.44.20:8000/iot/api/v1/Equipment/heartbeat，间隔: 60s
+[2026-04-09 08:27:41.789 INF] [IndustrialDataProcessor.Application.Services.CollectionTaskManager] 准备启动/重启所有采集任务...
+[2026-04-09 08:27:41.793 INF] [IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigCache] 缓存未命中，从数据库加载配置...
+[2026-04-09 08:27:45.971 ERR] [Microsoft.Extensions.Hosting.Internal.Host] Hosting failed to start
+SqlSugar.SqlSugarException: 中文提示 :  连接数据库过程中发生错误，检查服务器是否正常连接字符串是否正确，错误信息：Exception while connectingDbType="PostgreSQL";ConfigId="".
+English Message : Connection open error . Exception while connectingDbType="PostgreSQL";ConfigId="" 
+   at SqlSugar.Check.Exception(Boolean isException, String message, String[] args)
+   at SqlSugar.AdoProvider.CheckConnection()
+   at SqlSugar.PostgreSQLProvider.GetCommand(String sql, SugarParameter[] parameters)
+   at SqlSugar.AdoProvider.GetDataReaderAsync(String sql, SugarParameter[] parameters)
+   at SqlSugar.QueryableProvider`1.GetDataAsync[TResult](KeyValuePair`2 sqlObj)
+   at SqlSugar.QueryableProvider`1._ToListAsync[TResult]()
+   at SqlSugar.QueryableProvider`1.FirstAsync()
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigPersistenceRepository.GetLatestAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigPersistenceRepository.cs:line 40
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigRepository.GetLatestParsedConfigAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigRepository.cs:line 21
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigCache.GetOrLoadAsync(IWorkstationConfigRepository repository, CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigCache.cs:line 88
+   at IndustrialDataProcessor.Application.Services.DataCollectionAppService.StartAllProtocolCollectionTasksAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Application\Services\DataCollectionAppService.cs:line 37
+   at IndustrialDataProcessor.Application.Services.CollectionTaskManager.StartOrRestartAllTasksAsync(CancellationToken appStoppingToken) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Application\Services\CollectionTaskManager.cs:line 51
+   at IndustrialDataProcessor.Api.BackgroundServices.DataCollectionHostedService.ExecuteAsync(CancellationToken stoppingToken) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\BackgroundServices\DataCollectionHostedService.cs:line 24
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+[2026-04-09 08:27:46.065 FTL] [] 应用程序异常终止
+SqlSugar.SqlSugarException: 中文提示 :  连接数据库过程中发生错误，检查服务器是否正常连接字符串是否正确，错误信息：Exception while connectingDbType="PostgreSQL";ConfigId="".
+English Message : Connection open error . Exception while connectingDbType="PostgreSQL";ConfigId="" 
+   at SqlSugar.Check.Exception(Boolean isException, String message, String[] args)
+   at SqlSugar.AdoProvider.CheckConnection()
+   at SqlSugar.PostgreSQLProvider.GetCommand(String sql, SugarParameter[] parameters)
+   at SqlSugar.AdoProvider.GetDataReaderAsync(String sql, SugarParameter[] parameters)
+   at SqlSugar.QueryableProvider`1.GetDataAsync[TResult](KeyValuePair`2 sqlObj)
+   at SqlSugar.QueryableProvider`1._ToListAsync[TResult]()
+   at SqlSugar.QueryableProvider`1.FirstAsync()
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigPersistenceRepository.GetLatestAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigPersistenceRepository.cs:line 40
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigRepository.GetLatestParsedConfigAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigRepository.cs:line 21
+   at IndustrialDataProcessor.Infrastructure.Persistence.Repositories.WorkstationConfigCache.GetOrLoadAsync(IWorkstationConfigRepository repository, CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Infrastructure\Persistence\Repositories\WorkstationConfigCache.cs:line 88
+   at IndustrialDataProcessor.Application.Services.DataCollectionAppService.StartAllProtocolCollectionTasksAsync(CancellationToken token) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Application\Services\DataCollectionAppService.cs:line 37
+   at IndustrialDataProcessor.Application.Services.CollectionTaskManager.StartOrRestartAllTasksAsync(CancellationToken appStoppingToken) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Application\Services\CollectionTaskManager.cs:line 51
+   at IndustrialDataProcessor.Api.BackgroundServices.DataCollectionHostedService.ExecuteAsync(CancellationToken stoppingToken) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\BackgroundServices\DataCollectionHostedService.cs:line 24
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at IndustrialDataProcessor.Api.Program.Main(String[] args) in D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\Program.cs:line 140

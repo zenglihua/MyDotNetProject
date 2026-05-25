@@ -1,0 +1,11 @@
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\appsettings.Development.json
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\appsettings.json
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\dotnet-tools.json
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Api.pdb
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\Microsoft.Data.SqlClient.SNI.dll
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\e_sqlite3.dll
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Application.pdb
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Contracts.pdb
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Infrastructure.pdb
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Domain.pdb
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.Api\obj\Release\net8.0\win-x64\PubTmp\Out\IndustrialDataProcessor.Api.exe

@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|d:\\newcodes\\industrialdatasolution\\industrialdatasolution\\industrialdatasolution\\industrialdataprocessor.infrastructure\\communication\\drivers\\tcpcommon\\cjt1882004overtcpdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|solutionrelative:industrialdataprocessor.infrastructure\\communication\\drivers\\tcpcommon\\cjt1882004overtcpdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|d:\\newcodes\\industrialdatasolution\\industrialdatasolution\\industrialdatasolution\\industrialdataprocessor.infrastructure\\communication\\drivers\\tcpcommon\\modbustcpnetdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|solutionrelative:industrialdataprocessor.infrastructure\\communication\\drivers\\tcpcommon\\modbustcpnetdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|d:\\newcodes\\industrialdatasolution\\industrialdatasolution\\industrialdatasolution\\industrialdataprocessor.infrastructure\\opcua\\nodemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|solutionrelative:industrialdataprocessor.infrastructure\\opcua\\nodemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|d:\\newcodes\\industrialdatasolution\\industrialdatasolution\\industrialdatasolution\\industrialdataprocessor.infrastructure\\opcua\\workstationopcserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DFA1340-C32D-C957-9E06-D5B9F633136D}|IndustrialDataProcessor.Infrastructure\\IndustrialDataProcessor.Infrastructure.csproj|solutionrelative:industrialdataprocessor.infrastructure\\opcua\\workstationopcserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CJT1882004OverTcpDriver.cs",
+              "DocumentMoniker": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\CJT1882004OverTcpDriver.cs",
+              "RelativeDocumentMoniker": "IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\CJT1882004OverTcpDriver.cs",
+              "ToolTip": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\CJT1882004OverTcpDriver.cs",
+              "RelativeToolTip": "IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\CJT1882004OverTcpDriver.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T03:08:04.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModbusTcpNetDriver.cs",
+              "DocumentMoniker": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\ModbusTcpNetDriver.cs",
+              "RelativeDocumentMoniker": "IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\ModbusTcpNetDriver.cs",
+              "ToolTip": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\ModbusTcpNetDriver.cs",
+              "RelativeToolTip": "IndustrialDataProcessor.Infrastructure\\Communication\\Drivers\\TcpCommon\\ModbusTcpNetDriver.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T03:07:14.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkstationOpcServer.cs",
+              "DocumentMoniker": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\OpcUa\\WorkstationOpcServer.cs",
+              "RelativeDocumentMoniker": "IndustrialDataProcessor.Infrastructure\\OpcUa\\WorkstationOpcServer.cs",
+              "ToolTip": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\OpcUa\\WorkstationOpcServer.cs",
+              "RelativeToolTip": "IndustrialDataProcessor.Infrastructure\\OpcUa\\WorkstationOpcServer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:09:45.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NodeManager.cs",
+              "DocumentMoniker": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\OpcUa\\NodeManager.cs",
+              "RelativeDocumentMoniker": "IndustrialDataProcessor.Infrastructure\\OpcUa\\NodeManager.cs",
+              "ToolTip": "D:\\newCodes\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataSolution\\IndustrialDataProcessor.Infrastructure\\OpcUa\\NodeManager.cs",
+              "RelativeToolTip": "IndustrialDataProcessor.Infrastructure\\OpcUa\\NodeManager.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:09:44.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

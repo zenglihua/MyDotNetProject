@@ -1,0 +1,15 @@
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\IndustrialDataProcessor.WpfClient.csproj.AssemblyReference.cache
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\AlarmHistory.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\AlarmRealtime.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\Log.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\ProtocolConfig.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\RealTimeMonitor.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\Settings.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\TaskControl.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\TaskStatus.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\Views\WorkstationConfig.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\App.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\IndustrialDataProcessor.WpfClient_MarkupCompile.cache
+D:\newCodes\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataSolution\IndustrialDataProcessor.WpfClient\obj\Debug\net8.0-windows\IndustrialDataProcessor.WpfClient_MarkupCompile.lref
